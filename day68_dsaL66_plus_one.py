@@ -12,18 +12,18 @@ Think about that before you write.
 '''
 
 def plus_one(digits):
-        num_str = ""
+    num_str = ""
 
-        for i in digits:
-                num_str = num_str + str(i)
+    for i in digits:
+        num_str = num_str + str(i)
 
-        total = int(num_str) + 1
-        total_str = str(total)
+    total = int(num_str) + 1
+    total_str = str(total)
 
-        result = []
-        for i in total_str:
-                result.append(int(i))
-        return result
+    result = []
+    for i in total_str:
+        result.append(int(i))
+    return result
 
 print(plus_one([1, 2, 3]))
 print(plus_one([4, 3, 2, 9]))

@@ -9,14 +9,14 @@ File: day50_even_odd_split.py
 '''
 
 def split_even_odd(nums):
-        result = {'even': [], 'odd': []}
+    result = {'even': [], 'odd': []}
 
-        for i in nums:
-                if i % 2 == 0:
-                        result['even'].append(i)
-                else:
-                        result['odd'].append(i)
-        return result
+    for i in nums:
+        if i % 2 == 0:
+            result['even'].append(i)
+        else:
+            result['odd'].append(i)
+    return result
 
 print(split_even_odd([1, 2, 3, 4, 5, 6]))
 print(split_even_odd([2, 4]))

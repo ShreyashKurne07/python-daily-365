@@ -15,8 +15,8 @@ Removed: 2
 unique = []
 
 for num in numbers:
-        if num not in unique:
-                unique.append(num)
+    if num not in unique:
+        unique.append(num)
 
 print("Original:",numbers)
 print("Unique:",unique)

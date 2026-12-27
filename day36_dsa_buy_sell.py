@@ -20,17 +20,17 @@ Explanation: In this case, no transactions are done and the max profit = 0.
 
 
 def maxprofit(prices):
-	lowest_price = float('inf')
-	max_profit = 0
+    lowest_price = float('inf')
+    max_profit = 0
 
-	for price in prices:
-		if price < lowest_price:
-			lowest_price = price
+    for price in prices:
+        if price < lowest_price:
+            lowest_price = price
 
-		today_profit = price - lowest_price
+        today_profit = price - lowest_price
 
-		if today_profit > max_profit:
-			max_profit = today_profit
-	return max_profit
+        if today_profit > max_profit:
+            max_profit = today_profit
+    return max_profit
 
 print("Output:",maxprofit([7,1,5,3,6,4]))

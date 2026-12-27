@@ -14,8 +14,8 @@ total = 0
 count = 0
 
 for digit in str(number):
-        total += int(digit)
-        count += 1
+    total += int(digit)
+    count += 1
 
 print("Sum:",total)
 print("Count:",count)

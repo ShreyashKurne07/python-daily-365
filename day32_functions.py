@@ -10,30 +10,30 @@
 
 
 def is_even(n):
-	if (n % 2 == 0):
-		return True
+    if (n % 2 == 0):
+        return True
 
-	else:
-		return False
+    else:
+        return False
 
 
 
 
 
 def find_max(list1):
-	max_no = list1[0]
-	for i in list1:
-		if (i > max_no):
-			max_no = i
-	return max_no
+    max_no = list1[0]
+    for i in list1:
+        if (i > max_no):
+            max_no = i
+    return max_no
 
 def count_vowels(word):
-	vowels = "aeiouAEIOU"
-	count = 0
-	for i in word:
-		if i in vowels:
-			count += 1
-	return count
+    vowels = "aeiouAEIOU"
+    count = 0
+    for i in word:
+        if i in vowels:
+            count += 1
+    return count
 
 
 print(is_even(10))

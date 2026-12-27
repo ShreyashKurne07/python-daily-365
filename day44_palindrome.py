@@ -18,17 +18,17 @@ Output: True
 
 def is_palindrome(s):
 
-        s = s.lower()
-        s = s.replace(" ", "")
+    s = s.lower()
+    s = s.replace(" ", "")
 
-        reversed_s = ""
-        for i in s:
-                reversed_s = i + reversed_s
+    reversed_s = ""
+    for i in s:
+        reversed_s = i + reversed_s
 
-        if s == reversed_s:
-                return True
-        else:
-                return False
+    if s == reversed_s:
+        return True
+    else:
+        return False
 
 print(is_palindrome("madam"))
 print(is_palindrome("Nurses Run"))

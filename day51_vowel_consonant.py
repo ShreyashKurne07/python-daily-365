@@ -7,18 +7,18 @@ Input:  "abc 123"       → Output: {'vowels': 1, 'consonants': 2}
 
 '''
 def count_vowels_consonants(s):
-        counts = {'vowels': 0, 'consonants': 0}
-        vowels_list = "aeiou"
+    counts = {'vowels': 0, 'consonants': 0}
+    vowels_list = "aeiou"
 
-        for i in s:
-                char = i.lower()
-                if char.isalpha():
+    for i in s:
+        char = i.lower()
+        if char.isalpha():
 
-                        if char in vowels_list:
-                                counts['vowels'] = counts['vowels'] + 1
-                        else:
-                                counts['consonants'] = counts['consonants'] + 1
-        return counts
+            if char in vowels_list:
+                counts['vowels'] = counts['vowels'] + 1
+            else:
+                counts['consonants'] = counts['consonants'] + 1
+    return counts
 print(count_vowels_consonants("hello world"))
 print(count_vowels_consonants("AEIOU"))
 print(count_vowels_consonants("abc 123"))

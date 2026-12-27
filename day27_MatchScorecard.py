@@ -17,17 +17,17 @@ top_name = ""
 
 
 for i in players:
-	total_runs = total_runs + i[1]
+    total_runs = total_runs + i[1]
 
-	if (i[1]>=50):
-		scored_fifty += 1
+    if (i[1]>=50):
+        scored_fifty += 1
 
-	if (i[1] == 0):
-		scored_duck.append(i[0])
+    if (i[1] == 0):
+        scored_duck.append(i[0])
 
-	if (i[1] > top_score):
-		top_score = i[1]
-		top_name = i[0]
+    if (i[1] > top_score):
+        top_score = i[1]
+        top_name = i[0]
 
 
 avg_runs = (total_runs / len(players))

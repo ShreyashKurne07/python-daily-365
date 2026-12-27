@@ -15,10 +15,10 @@ words = sentence.split()
 print(words)
 
 for i in words:
-	count += 1
+    count += 1
 
 for i in sentence:
-	char_count += 1
+    char_count += 1
 
 print("Word Count:",count)
 print(char_count)
@@ -26,14 +26,14 @@ print(char_count)
 
 long_word = words[0]
 for i in words:
-	if (len(i) > len(long_word)):
-		long_word = i
+    if (len(i) > len(long_word)):
+        long_word = i
 
 print(long_word)
 
 for i in words:
-	if (i[0].isupper()):
-		cap_letter += 1
+    if (i[0].isupper()):
+        cap_letter += 1
 
 print(cap_letter)
 

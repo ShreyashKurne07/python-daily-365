@@ -21,13 +21,13 @@ for i in balls:
             fours += 1
         elif i == "6":
             sixes += 1
-            
+
     elif i == "wd":
         total_runs = total_runs + 1
 
     elif i == "nb":
         total_runs = total_runs + 1
-        
+
     elif i == "W":
         wickets += 1
         legal_balls += 1

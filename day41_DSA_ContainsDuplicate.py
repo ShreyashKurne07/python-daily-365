@@ -16,15 +16,15 @@ Output: True
 
 
 def containduplicates(nums):
-	word_counts = {}
-	for i in nums:
-		if i in word_counts:
-			return True
+    word_counts = {}
+    for i in nums:
+        if i in word_counts:
+            return True
 
-		else:
-			word_counts[i] = 1
+        else:
+            word_counts[i] = 1
 
-	return False
+    return False
 
 print(containduplicates([1,2,3,1]))
 print(containduplicates([1,2,3,4]))

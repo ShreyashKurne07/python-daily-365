@@ -15,12 +15,12 @@ def thirdMax(nums):
     first = float('-inf')
     second = float('-inf')
     third = float('-inf')
-    
+
     for num in nums:
         # Ignore duplicates - if we've already seen this exact number, skip it
         if num == first or num == second or num == third:
             continue
-            
+
         # The Waterfall: shift values down if a new max is found
         if num > first:
             third = second
@@ -31,7 +31,7 @@ def thirdMax(nums):
             second = num
         elif num > third:
             third = num
-            
+
     # If 'third' was never updated, it means we had less than 3 unique numbers
     if third != float('-inf'):
         return third

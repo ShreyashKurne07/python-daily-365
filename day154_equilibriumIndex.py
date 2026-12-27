@@ -15,13 +15,13 @@ left_sum = 0
 right_sum = sum(numbers)
 
 for i in range(len(numbers)):
-        right_sum -= numbers[i]
+    right_sum -= numbers[i]
 
-        if left_sum == right_sum:
-                print("Index:",i)
-                print("Element:",numbers[i])
-                print("Left sum:",left_sum)
-                print("Right sum:",right_sum)
-                break
+    if left_sum == right_sum:
+        print("Index:",i)
+        print("Element:",numbers[i])
+        print("Left sum:",left_sum)
+        print("Right sum:",right_sum)
+        break
 
-        left_sum += numbers[i]
+    left_sum += numbers[i]

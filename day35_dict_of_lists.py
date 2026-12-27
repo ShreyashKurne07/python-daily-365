@@ -27,18 +27,18 @@ best_individual_team = ""
 highest_individual = 0
 
 for team,scores_list in team_scores.items():
-	team_total = sum(scores_list)
-	print(team, "total:", team_total)
+    team_total = sum(scores_list)
+    print(team, "total:", team_total)
 
-	if team_total > highest_team_total:
-		highest_team_total = team_total
-		top_team = team
+    if team_total > highest_team_total:
+        highest_team_total = team_total
+        top_team = team
 
-	team_best_score = max(scores_list)
+    team_best_score = max(scores_list)
 
-	if team_best_score > highest_individual:
-        	highest_individual = team_best_score
-        	best_individual_team = team
+    if team_best_score > highest_individual:
+        highest_individual = team_best_score
+        best_individual_team = team
 
 print("Top team:", top_team)
 print("Highest individual:", highest_individual, "(" + best_individual_team + ")")

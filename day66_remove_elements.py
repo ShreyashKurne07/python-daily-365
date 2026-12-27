@@ -17,14 +17,14 @@ Output: 0
 '''
 
 def remove_element(nums, val):
-        k = 0
-        
-        for i in nums:
-                if i != val:
-                        nums[k] = i
-                        k = k + 1
-                        
-        return k
+    k = 0
+
+    for i in nums:
+        if i != val:
+            nums[k] = i
+            k = k + 1
+
+    return k
 
 nums1 = [3, 2, 2, 3]
 k1 = remove_element(nums1, 3)

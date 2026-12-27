@@ -11,14 +11,14 @@ Expected output:
 '''
 
 def canBuild(ransomNote,magazine):
-	mag_list = list(magazine)
+    mag_list = list(magazine)
 
-	for i in ransomNote:
-		if i in mag_list:
-			mag_list.remove(i)
-		else:
-			return False
-	return True
+    for i in ransomNote:
+        if i in mag_list:
+            mag_list.remove(i)
+        else:
+            return False
+    return True
 print(canBuild("a","b"))
 print(canBuild("aa","ab"))
 print(canBuild("aa","aab"))

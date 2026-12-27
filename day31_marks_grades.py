@@ -15,23 +15,23 @@ max_mark = marks[0]
 min_mark = marks[0]
 
 for i in marks:
-	if (i >= 35):
-		passed += 1
+    if (i >= 35):
+        passed += 1
 
 
-	if (i <35):
-		failed += 1
+    if (i <35):
+        failed += 1
 
-	if (i > max_mark):
-		max_mark = i
+    if (i > max_mark):
+        max_mark = i
 
-	if (i < min_mark):
-		min_mark = i
+    if (i < min_mark):
+        min_mark = i
 
-	if (i >= 75):
-		distinction += 1
+    if (i >= 75):
+        distinction += 1
 
-	total_sum = total_sum + i
+    total_sum = total_sum + i
 
 average = total_sum / len(marks)
 

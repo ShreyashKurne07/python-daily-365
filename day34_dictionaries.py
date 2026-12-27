@@ -34,12 +34,12 @@ best_player = ""
 
 above_50 = []
 for name,score in scores.items():
-	if score > highest_score:
-		highest_score = score
-		best_player = name
+    if score > highest_score:
+        highest_score = score
+        best_player = name
 
-	if score > 50:
-		above_50.append(name)
+    if score > 50:
+        above_50.append(name)
 
 print("Highest:",best_player)
 print("Above 50:",above_50)

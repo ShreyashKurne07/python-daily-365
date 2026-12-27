@@ -10,16 +10,16 @@ Input:  [1]            → Output: 1
 
 def single_number(nums):
 
-        counts = {}
+    counts = {}
 
-        for i in nums:
-                if i in counts:
-                        counts[i] = counts[i] + 1
-                else:
-                        counts[i] = 1
-        for i in counts:
-                if counts[i] == 1:
-                        return i
+    for i in nums:
+        if i in counts:
+            counts[i] = counts[i] + 1
+        else:
+            counts[i] = 1
+    for i in counts:
+        if counts[i] == 1:
+            return i
 print(single_number([2, 2, 1]))
 print(single_number([4, 1, 2, 1, 2]))
 print(single_number([1]))

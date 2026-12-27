@@ -9,10 +9,10 @@ Input:  1   → Output: 1
 
 def find_factorial(num):
 
-        total = 1
-        for i in range(1, num + 1):
-                total = total * i
-        return total
+    total = 1
+    for i in range(1, num + 1):
+        total = total * i
+    return total
 
 print(find_factorial(5))
 print(find_factorial(0))

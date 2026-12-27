@@ -9,12 +9,12 @@ max_val = arr[0]
 min_val = arr[0]
 
 for i in arr:
-	total_sum = total_sum + int(i)
+    total_sum = total_sum + int(i)
 
-	if (i > max_val):
-		max_val = i
-	if (i < min_val):
-		min_val = i
+    if (i > max_val):
+        max_val = i
+    if (i < min_val):
+        min_val = i
 
 print("Sum:",total_sum)
 print("Maximum VALUE:",max_val)

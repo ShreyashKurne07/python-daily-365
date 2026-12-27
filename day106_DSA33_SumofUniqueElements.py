@@ -18,7 +18,7 @@ def sumUniqueElements(nums):
         for j in nums:
             if i == j:
                 counter+=1
-                
+
         if counter == 1:
             addition.append(i)
     return sum(addition)

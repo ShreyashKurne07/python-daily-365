@@ -32,10 +32,10 @@ word_counts = {}
 
 for i in sentence1:
 
-	if i in word_counts:
-		word_counts[i] += 1
-	else:
-		word_counts[i] = 1
+    if i in word_counts:
+        word_counts[i] += 1
+    else:
+        word_counts[i] = 1
 
 print("Word counts:",word_counts)
 
@@ -50,14 +50,14 @@ one_count = 1
 repeated_word = []
 for word,count in sentence2:
 
-	if count > max_count:
-		max_count = count
-		most_repeated = word
+    if count > max_count:
+        max_count = count
+        most_repeated = word
 
-	if count == 1:
-		appeared_once += 1
-	if count > 1:
-		repeated_word.append(word)
+    if count == 1:
+        appeared_once += 1
+    if count > 1:
+        repeated_word.append(word)
 print("Most repeated:",most_repeated,"("+ str(max_count)+")")
 print("Words appearing once: ",appeared_once)
 print("Repeated Words:",repeated_word)

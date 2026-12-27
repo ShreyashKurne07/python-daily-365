@@ -15,18 +15,18 @@ Output: True   (empty after cleaning → counts as palindrome)
 '''
 
 def is_palindrome(s):
-        cleaned_s = ""
+    cleaned_s = ""
 
-        for i in s:
-                if i.isalnum():
-                        cleaned_s = cleaned_s + i.lower()
-        reversed_s = ""
-        for i in cleaned_s:
-                reversed_s = i + reversed_s
-        if cleaned_s == reversed_s:
-                return True
-        else:
-                return False
+    for i in s:
+        if i.isalnum():
+            cleaned_s = cleaned_s + i.lower()
+    reversed_s = ""
+    for i in cleaned_s:
+        reversed_s = i + reversed_s
+    if cleaned_s == reversed_s:
+        return True
+    else:
+        return False
 
 print(is_palindrome("A man, a plan, a canal: Panama"))
 print(is_palindrome("race a car"))

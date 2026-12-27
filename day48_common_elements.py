@@ -7,12 +7,12 @@ Input:  [1,2], [8,9]                → Output: []
 '''
 
 def find_common(list1, list2):
-        common = []
+    common = []
 
-        for i in list1:
-                if i in list2 and i not in common:
-                        common.append(i)
-        return common
+    for i in list1:
+        if i in list2 and i not in common:
+            common.append(i)
+    return common
 
 print(find_common([1, 2, 3, 4, 5], [4, 5, 6, 7]))
 print(find_common([1, 2, 2, 3], [2, 3]))

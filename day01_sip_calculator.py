@@ -6,7 +6,7 @@ def calculate_sip_return(monthly_investment, annual_rate, years):
     # Convert annual rate to a decimal monthly rate
     monthly_rate = annual_rate / 12 / 100
     months = years * 12
-    
+
     # Future Value of SIP formula
     future_value = monthly_investment * (((1 + monthly_rate)**months - 1) / monthly_rate) * (1 + monthly_rate)
     return round(future_value, 2)

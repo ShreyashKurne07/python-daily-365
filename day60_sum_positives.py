@@ -6,11 +6,11 @@ Input: [1, -4, 7, 12] → Output: 20
 
 def sum_positives(nums):
 
-        total = 0
-        for i in nums:
-                if i > 0:
-                        total = total + i
-        return total
+    total = 0
+    for i in nums:
+        if i > 0:
+            total = total + i
+    return total
 
 print(sum_positives([1, -4, 7, 12]))
 print(sum_positives([-1, -2, -3]))

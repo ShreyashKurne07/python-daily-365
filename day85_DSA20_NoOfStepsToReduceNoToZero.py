@@ -17,13 +17,13 @@ Step 6) 1 is odd; subtract 1 and obtain 0.
 def steps_reducetoZero(num):
     count = 0
     current = num
-    
+
     while num > 0:
         if (num % 2 == 0):
             count+= 1
             current = num//2
             num = current
-        
+
         else:
             count+=1
             current = num -1

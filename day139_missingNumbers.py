@@ -15,8 +15,8 @@ Total missing: 4
 missing = []
 
 for num in range(1,11):
-        if num not in numbers:
-                missing.append(num)
+    if num not in numbers:
+        missing.append(num)
 
 print("Numbers:",numbers)
 print("Missing:",missing)

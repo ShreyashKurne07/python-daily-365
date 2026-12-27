@@ -13,17 +13,17 @@ Output: 5
 '''
 
 def secondlargest(nums):
-	largest_no = -9999
-	second_largest = -9999
-	list1 = nums.copy()
-	for i in list1:
-		if i > largest_no:
-			largest_no = i
-	list1.remove(largest_no)
-	for i in list1:
-		if i > second_largest:
-			second_largest = i
-	return ("Output: ",second_largest)
+    largest_no = -9999
+    second_largest = -9999
+    list1 = nums.copy()
+    for i in list1:
+        if i > largest_no:
+            largest_no = i
+    list1.remove(largest_no)
+    for i in list1:
+        if i > second_largest:
+            second_largest = i
+    return ("Output: ",second_largest)
 
 print(secondlargest([4,1,7,3,7,2]))
 print(secondlargest([10,20,4,45,99]))
